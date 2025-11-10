@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Bootstrap</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"
+        integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-8">
+                <img src='URlogo.png' heght="500px" width="460px">
+            </div>
+            <div class="col-md-4">
+                <img src='JNTUK.jpg' height="100px" width="100px">
+                <img src='Aicte.jpg' height="100px" width="100px">
+                <img src='ISO.jpg' height="100px" width="100px">
+                <img src='Naac.jpg' height="100px" width="100px">
+            </div>
+            <hr style="border: 1px solid black;">
+            <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+                <div class="container-fluid d-flex justify-content-center">
+                    <ul class="navbar-nav">
+                        <li class="nav-item me-5"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item dropdown me-5"><a href="" class="nav-link dropdown-toggle"
+                                data-bs-toggle="dropdown">About</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="about.html">About URCE</a></li>
+                                <li><a class="dropdown-item" href="profile.html">Principal Profile</a></li>
+                        </li>
+                    </ul>
+                    <li class="nav-item dropdown me-5">
+                        <a href="" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Departments</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="department.html">CSE</a></li>
+                            <li><a class="dropdown-item" href="department.html">IT</a></li>
+                            <li><a class="dropdown-item" href="department.html">AIML</a></li>
+                            <li><a class="dropdown-item" href="department.html">AIDS</a></li>
+                            <li><a class="dropdown-item" href="department.html">ECE</a></li>
+                            <li><a class="dropdown-item" href="department.html">EEE</a></li>
+                            <li><a class="dropdown-item" href="department.html">MECH</a></li>
+                    </li>
+                    </ul>
+                    <li class="nav-item dropdown me-5">
+                        <a href="" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Admissions</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="admissions.html">B.Tech</a></li>
+                            <li><a class="dropdown-item" href="admissions.html">Diploma</a></li>
+                            <li><a class="dropdown-item" href="admissions.html">M.Tech</a></li>
+                        </ul>
+
+                    <li class="nav-item me-5"><a class="nav-link" href="form.html">Contact US</a></li>
+                    <li class="nav-item me-5"><a class="nav-link" href="onlinepayment.html">Online Payment</a></li>
+                </div>
+        </div>
+    </div>
+    <br>
+    <br>
+    <div class="container border border-dark rounded-4">
+        <div class="row">
+            <div class="col-md-12 col-12">
+                <h2 class="text-center">APPLICATION</h2>
+            </div>
+            <hr>
+        </div>
+        <div class="row">
+            <div class="col-md-5 col-5 text-center">
+                <label class="d-block mt-2" for="fname">Full Name</label>
+                <label class="d-block mt-2" for="">Email</label>
+                <label class="d-block mt-2" for="">Date of Birth</label>
+                <label class="d-block mt-2" for="number">Ph No</label>
+                <label class="d-block mt-2" for="select">Gender</label>
+                <label class="d-block mt-2" for="course">Course</label>
+                <label class="d-block mt-2" for="course">Payment Type</label>
+                <button class="btn-lg text-end mt-4">submit</button>
+            </div>
+            <div class="col-md-2 col-2">
+                <h5 class="mt-2">:</h5>
+                <h5 class="mt-2">:</h5>
+                <h5 class="mt-2">:</h5>
+                <h5 class="mt-2">:</h5>
+                <h5 class="mt-2">:</h5>
+                <h5 class="mt-2">:</h5>
+                <h5 class="mt-2">:</h5>
+            </div>
+            <div class="col-md-5 col-5 text-center">
+                <input class="d-block mt-1" id="fname" type="text" placeholder="Enter the name">
+                <input class="d-block mt-1" type="Email" placeholder="Enter Email">
+                <input class="d-block mt-1" type="datetime">
+                <input class="d-block mt-1" type="number">
+                <select name="select" class="d-block mt-1" id="">
+                    <option value="">Male</option>
+                    <option value="">Female</option>
+                    <option value="">Not prefer to say</option>
+                </select>
+                <select name="course" class="d-block mt-2" id="">
+                    <option value="">Choose your course</option>
+                    <option value="">CSE</option>
+                    <option value="">AIML</option>
+                    <option value="">AIDS</option>
+                    <option value="">ECE</option>
+                    <option value="">EEE</option>
+                    <option value="">MECH</option>
+                    <option value="">Civil</option>
+                </select>
+
+                <div class="d-block mt-1">
+                    <input type="radio" name="payment" id="phonepe" value="PhonePe">
+                    <label for="phonepe">PhonePe</label>
+
+                    <input type="radio" name="payment" id="gpay" value="GPay" class="ms-3">
+                    <label for="gpay">GPay</label>
+                </div>
+                <button class="btn-lg text-end mt-4">cancel</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="footer bg-dark text-white pt-5 mt-5 d-flex justify-content-center">
+        <label class="me-2">Follow US </label>
+        <a href="https://www.instagram.com/usharama2008/"><i class="fa-brands fa-instagram me-2"></i></a>
+        <a href="https://www.youtube.com/user/UshaRamaCollege"><i class="fa-brands fa-youtube me-2"></i></a>
+        <a href="https://www.facebook.com/urcet"><i class="fa-brands fa-facebook me-2"></i></a>
+        <a href="https://twitter.com/UshaRama2008"><i class="fa-brands fa-twitter me-2"></i></a>
+    </div>
